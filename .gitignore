@@ -1,0 +1,6 @@
+Game/
+Data/
+runtime/
+*.log
+*.lock
+*.txt
